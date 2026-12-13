@@ -13,3 +13,10 @@ cannibals_cond
 # журналы и вывод тестов
 cannibals.log
 tests/out/
+
+# ИДЗ-5 (UDP)
+/IHW-5/cannibals_server
+/IHW-5/cannibals_cook
+/IHW-5/cannibals_savage
+/IHW-5/cannibals_observer
+/IHW-5/tests/out/
